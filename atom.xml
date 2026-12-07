@@ -6,7 +6,7 @@
   <link href="http://kingsamchen.github.io/atom.xml" rel="self"/>
   
   <link href="http://kingsamchen.github.io/"/>
-  <updated>2026-12-01T15:05:29.586Z</updated>
+  <updated>2026-12-07T14:21:19.087Z</updated>
   <id>http://kingsamchen.github.io/</id>
   
   <author>
@@ -15,6 +15,32 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>一周杂记 in Week 1 Dec 2026</title>
+    <link href="http://kingsamchen.github.io/2026/12/07/weekly-2026-dec-1/"/>
+    <id>http://kingsamchen.github.io/2026/12/07/weekly-2026-dec-1/</id>
+    <published>2026-12-07T13:07:17.000Z</published>
+    <updated>2026-12-07T14:21:19.087Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;本周（11.30 ~ 12.4）是12月份的第一周，这周天气有点异常。&lt;/p&gt;
+&lt;h2 id=&quot;Life&quot;&gt;&lt;a href=&quot;#Life&quot; class=&quot;headerlink&quot;</summary>
+        
+      
+    
+    
+    
+    <category term="CODE-LIFE" scheme="http://kingsamchen.github.io/categories/CODE-LIFE/"/>
+    
+    
+    <category term="杂记" scheme="http://kingsamchen.github.io/tags/%E6%9D%82%E8%AE%B0/"/>
+    
+  </entry>
   
   <entry>
     <title>一周杂记 in Week 4 Nov 2026</title>
@@ -508,32 +534,6 @@
     
     
     <category term="TotW" scheme="http://kingsamchen.github.io/tags/TotW/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>一周杂记 in Week 4 July 2026</title>
-    <link href="http://kingsamchen.github.io/2026/07/27/weekly-2026-july-4/"/>
-    <id>http://kingsamchen.github.io/2026/07/27/weekly-2026-july-4/</id>
-    <published>2026-07-27T14:12:24.000Z</published>
-    <updated>2026-07-27T15:19:33.641Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;本周（7.20 ~ 7.26）是7月份第四周，这周在温州老家居家办公了4天。&lt;/p&gt;
-&lt;h2 id=&quot;Life&quot;&gt;&lt;a href=&quot;#Life&quot; class=&quot;headerlink&quot;</summary>
-        
-      
-    
-    
-    
-    <category term="CODE-LIFE" scheme="http://kingsamchen.github.io/categories/CODE-LIFE/"/>
-    
-    
-    <category term="杂记" scheme="http://kingsamchen.github.io/tags/%E6%9D%82%E8%AE%B0/"/>
     
   </entry>
   
