@@ -6,7 +6,7 @@
   <link href="http://kingsamchen.github.io/atom.xml" rel="self"/>
   
   <link href="http://kingsamchen.github.io/"/>
-  <updated>2026-12-07T14:21:19.087Z</updated>
+  <updated>2026-12-14T13:45:37.977Z</updated>
   <id>http://kingsamchen.github.io/</id>
   
   <author>
@@ -15,6 +15,32 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>一周杂记 in Week 2 Dec 2026</title>
+    <link href="http://kingsamchen.github.io/2026/12/14/weekly-2026-dec-2/"/>
+    <id>http://kingsamchen.github.io/2026/12/14/weekly-2026-dec-2/</id>
+    <published>2026-12-14T13:04:21.000Z</published>
+    <updated>2026-12-14T13:45:37.977Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;本周（12.7 ~ 12.13）是十二月份的第二周，已经体会到寒风凛冽，万物肃杀了。&lt;/p&gt;
+&lt;h2 id=&quot;Life&quot;&gt;&lt;a href=&quot;#Life&quot; class=&quot;headerlink&quot;</summary>
+        
+      
+    
+    
+    
+    <category term="CODE-LIFE" scheme="http://kingsamchen.github.io/categories/CODE-LIFE/"/>
+    
+    
+    <category term="杂记" scheme="http://kingsamchen.github.io/tags/%E6%9D%82%E8%AE%B0/"/>
+    
+  </entry>
   
   <entry>
     <title>一周杂记 in Week 1 Dec 2026</title>
@@ -508,32 +534,6 @@
     
     
     <category term="杂记" scheme="http://kingsamchen.github.io/tags/%E6%9D%82%E8%AE%B0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>TotW #2: Sorting with Custom Comparators Done Right — When Your Comparator Breaks std::sort</title>
-    <link href="http://kingsamchen.github.io/2026/08/01/tip-of-the-week-2-soring-with-custom-comparators-done-right/"/>
-    <id>http://kingsamchen.github.io/2026/08/01/tip-of-the-week-2-soring-with-custom-comparators-done-right/</id>
-    <published>2026-08-01T08:02:27.000Z</published>
-    <updated>2026-08-01T08:03:50.234Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;Suppose we have a vector of &lt;code&gt;Person&lt;/code&gt;&lt;/p&gt;
-&lt;figure class=&quot;highlight cpp&quot;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&quot;gutter&quot;&gt;&lt;pre&gt;&lt;span</summary>
-        
-      
-    
-    
-    
-    <category term="PROGRAMMING" scheme="http://kingsamchen.github.io/categories/PROGRAMMING/"/>
-    
-    
-    <category term="TotW" scheme="http://kingsamchen.github.io/tags/TotW/"/>
     
   </entry>
   
